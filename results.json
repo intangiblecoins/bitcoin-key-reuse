@@ -1,0 +1,853 @@
+{
+ "H": 982533,
+ "W": 929974,
+ "C": 877414,
+ "life": {
+  "keys": 1103749965,
+  "sigs": 2765460572,
+  "shapes": {
+   "ux31": {
+    "keys_over": 6153868,
+    "keys_over_pct": 0.557541852334283,
+    "stateful": 1680643421,
+    "stateless": 1084817151,
+    "stateless_pct": 39.22735915976024,
+    "bytes": 7275950350541,
+    "mean_bytes": 2631.0085286368712,
+    "vb_per_sig": 657.7521321592178,
+    "x_schnorr": 41.10950825995111
+   },
+   "ux255": {
+    "keys_over": 640381,
+    "keys_over_pct": 0.0580186654864356,
+    "stateful": 2083607298,
+    "stateless": 681853274,
+    "stateless_pct": 24.65604756414513,
+    "bytes": 5837936022539,
+    "mean_bytes": 2111.017629991725,
+    "vb_per_sig": 527.7544074979312,
+    "x_schnorr": 32.9846504686207
+   },
+   "bx8": {
+    "keys_over": 640381,
+    "keys_over_pct": 0.0580186654864356,
+    "stateful": 2083607298,
+    "stateless": 681853274,
+    "stateless_pct": 24.65604756414513,
+    "bytes": 5314247180578,
+    "mean_bytes": 1921.6499538573064,
+    "vb_per_sig": 480.4124884643266,
+    "x_schnorr": 30.025780529020413
+   },
+   "bx20": {
+    "keys_over": 39,
+    "keys_over_pct": 3.5334089455667617e-06,
+    "stateful": 2704810400,
+    "stateless": 60650172,
+    "stateless_pct": 2.1931309603209197,
+    "bytes": 2660284125244,
+    "mean_bytes": 961.9678371765989,
+    "vb_per_sig": 240.49195929414972,
+    "x_schnorr": 15.030747455884358
+   }
+  }
+ },
+ "life_bands": [
+  {
+   "band": "1",
+   "keys": 1004724969,
+   "keys_pct": 91.02831264868942,
+   "sigs": 1004724969,
+   "sigs_pct": 36.331198469171305
+  },
+  {
+   "band": "2",
+   "keys": 41627726,
+   "keys_pct": 3.771481523897489,
+   "sigs": 83255452,
+   "sigs_pct": 3.010545615546024
+  },
+  {
+   "band": "3-8",
+   "keys": 36725920,
+   "keys_pct": 3.3273767759530575,
+   "sigs": 161730509,
+   "sigs_pct": 5.848230513119751
+  },
+  {
+   "band": "9-32",
+   "keys": 14517482,
+   "keys_pct": 1.3152871991257549,
+   "sigs": 234008715,
+   "sigs_pct": 8.461835159369613
+  },
+  {
+   "band": "33-256",
+   "keys": 5513487,
+   "keys_pct": 0.49952318684784736,
+   "sigs": 435950117,
+   "sigs_pct": 15.764105314461883
+  },
+  {
+   "band": "257-1,048,576",
+   "keys": 640342,
+   "keys_pct": 0.05801513207749003,
+   "sigs": 744246174,
+   "sigs_pct": 26.91219616491426
+  },
+  {
+   "band": "over 1,048,576",
+   "keys": 39,
+   "keys_pct": 3.5334089455667617e-06,
+   "sigs": 101544636,
+   "sigs_pct": 3.671888763417163
+  }
+ ],
+ "life_by_fam": {
+  "p2pkh": {
+   "keys": 592779840,
+   "sigs": 1397277492,
+   "shapes": {
+    "ux31": {
+     "keys_over": 3388145,
+     "keys_over_pct": 0.5715688644202205,
+     "stateful": 926089426,
+     "stateless": 471188066,
+     "stateless_pct": 33.721867610245596,
+     "bytes": 3278186069035,
+     "mean_bytes": 2346.123864303255,
+     "vb_per_sig": 586.5309660758137,
+     "x_schnorr": 36.658185379738356
+    },
+    "ux255": {
+     "keys_over": 351531,
+     "keys_over_pct": 0.059302117966764864,
+     "stateful": 1146746478,
+     "stateless": 250531014,
+     "stateless_pct": 17.929939860506963,
+     "bytes": 2491384663955,
+     "mean_bytes": 1783.0278367892008,
+     "vb_per_sig": 445.7569591973002,
+     "x_schnorr": 27.859809949831263
+    },
+    "bx8": {
+     "keys_over": 351531,
+     "keys_over_pct": 0.059302117966764864,
+     "stateful": 1146746478,
+     "stateless": 250531014,
+     "stateless_pct": 17.929939860506963,
+     "bytes": 2204170343358,
+     "mean_bytes": 1577.4750226621413,
+     "vb_per_sig": 394.36875566553533,
+     "x_schnorr": 24.64804722909596
+    },
+    "bx20": {
+     "keys_over": 8,
+     "keys_over_pct": 1.3495735617459596e-06,
+     "stateful": 1391126221,
+     "stateless": 6151271,
+     "stateless_pct": 0.4402325976921984,
+     "bytes": 1223557685301,
+     "mean_bytes": 875.672650784387,
+     "vb_per_sig": 218.91816269609674,
+     "x_schnorr": 13.682385168506046
+    }
+   }
+  },
+  "p2wpkh": {
+   "keys": 428875228,
+   "sigs": 1041870261,
+   "shapes": {
+    "ux31": {
+     "keys_over": 2028250,
+     "keys_over_pct": 0.47292309454627673,
+     "stateful": 615893680,
+     "stateless": 425976581,
+     "stateless_pct": 40.88576063118861,
+     "bytes": 2827282510018,
+     "mean_bytes": 2713.660823089757,
+     "vb_per_sig": 678.4152057724392,
+     "x_schnorr": 42.40095036077745
+    },
+    "ux255": {
+     "keys_over": 170915,
+     "keys_over_pct": 0.03985191702422132,
+     "stateful": 738083127,
+     "stateless": 303787134,
+     "stateless_pct": 29.15786594277308,
+     "bytes": 2384253621932,
+     "mean_bytes": 2288.436200917726,
+     "vb_per_sig": 572.1090502294315,
+     "x_schnorr": 35.75681563933947
+    },
+    "bx8": {
+     "keys_over": 170915,
+     "keys_over_pct": 0.03985191702422132,
+     "stateful": 738083127,
+     "stateless": 303787134,
+     "stateless_pct": 29.15786594277308,
+     "bytes": 2242113136938,
+     "mean_bytes": 2152.0080002916984,
+     "vb_per_sig": 538.0020000729246,
+     "x_schnorr": 33.62512500455779
+    },
+    "bx20": {
+     "keys_over": 31,
+     "keys_over_pct": 7.228209506192323e-06,
+     "stateful": 987371360,
+     "stateless": 54498901,
+     "stateless_pct": 5.2308721191150305,
+     "bytes": 1158055292517,
+     "mean_bytes": 1111.5158344240328,
+     "vb_per_sig": 277.8789586060082,
+     "x_schnorr": 17.367434912875513
+    }
+   }
+  },
+  "p2tr": {
+   "keys": 82094897,
+   "sigs": 326312819,
+   "shapes": {
+    "ux31": {
+     "keys_over": 737473,
+     "keys_over_pct": 0.8983177115137863,
+     "stateful": 138660315,
+     "stateless": 187652504,
+     "stateless_pct": 57.50693600547761,
+     "bytes": 1170481771488,
+     "mean_bytes": 3586.992920091196,
+     "vb_per_sig": 896.748230022799,
+     "x_schnorr": 56.04676437642494
+    },
+    "ux255": {
+     "keys_over": 117935,
+     "keys_over_pct": 0.1436569193819684,
+     "stateful": 198777693,
+     "stateless": 127535126,
+     "stateless_pct": 39.08370084596646,
+     "bytes": 962297736652,
+     "mean_bytes": 2949.003779872957,
+     "vb_per_sig": 737.2509449682392,
+     "x_schnorr": 46.07818406051495
+    },
+    "bx8": {
+     "keys_over": 117935,
+     "keys_over_pct": 0.1436569193819684,
+     "stateful": 198777693,
+     "stateless": 127535126,
+     "stateless_pct": 39.08370084596646,
+     "bytes": 867963700282,
+     "mean_bytes": 2659.912972288104,
+     "vb_per_sig": 664.978243072026,
+     "x_schnorr": 41.56114019200162
+    },
+    "bx20": {
+     "keys_over": 0,
+     "keys_over_pct": 0.0,
+     "stateful": 326312819,
+     "stateless": 0,
+     "stateless_pct": 0.0,
+     "bytes": 278671147426,
+     "mean_bytes": 854.0,
+     "vb_per_sig": 213.5,
+     "x_schnorr": 13.34375
+    }
+   }
+  }
+ },
+ "win": {
+  "keys": 93608249,
+  "sigs": 354132398,
+  "shapes": {
+   "ux31": {
+    "keys_over": null,
+    "keys_over_pct": null,
+    "stateful": 142562608,
+    "stateless": 211569790,
+    "stateless_pct": 59.74313313180682,
+    "bytes": 1309010473430,
+    "mean_bytes": 3696.38722924752,
+    "vb_per_sig": 924.09680731188,
+    "x_schnorr": 57.7560504569925
+   },
+   "ux255": {
+    "keys_over": null,
+    "keys_over_pct": null,
+    "stateful": 189190411,
+    "stateless": 164941987,
+    "stateless_pct": 46.57636181595562,
+    "bytes": 1144187779240,
+    "mean_bytes": 3230.960470439646,
+    "vb_per_sig": 807.7401176099115,
+    "x_schnorr": 50.48375735061947
+   },
+   "bx8": {
+    "keys_over": null,
+    "keys_over_pct": null,
+    "stateful": 189190411,
+    "stateless": 164941987,
+    "stateless_pct": 46.57636181595562,
+    "bytes": 1077735530159,
+    "mean_bytes": 3043.3124341224493,
+    "vb_per_sig": 760.8281085306123,
+    "x_schnorr": 47.55175678316327
+   },
+   "bx20": {
+    "keys_over": null,
+    "keys_over_pct": null,
+    "stateful": 311749799,
+    "stateless": 42382599,
+    "stateless_pct": 11.968009490055186,
+    "bytes": 511078602769,
+    "mean_bytes": 1443.1851071954168,
+    "vb_per_sig": 360.7962767988542,
+    "x_schnorr": 22.549767299928387
+   }
+  }
+ },
+ "win_by_fam": {
+  "p2pkh": {
+   "keys": 7379583,
+   "sigs": 30763960,
+   "shapes": {
+    "ux31": {
+     "keys_over": null,
+     "keys_over_pct": null,
+     "stateful": 14581043,
+     "stateless": 16182917,
+     "stateless_pct": 52.60349122804737,
+     "bytes": 102854444132,
+     "mean_bytes": 3343.3421488000895,
+     "vb_per_sig": 835.8355372000224,
+     "x_schnorr": 52.2397210750014
+    },
+    "ux255": {
+     "keys_over": null,
+     "keys_over_pct": null,
+     "stateful": 23186747,
+     "stateless": 7577213,
+     "stateless_pct": 24.630161396647246,
+     "bytes": 72789672308,
+     "mean_bytes": 2366.0696577423714,
+     "vb_per_sig": 591.5174144355929,
+     "x_schnorr": 36.96983840222455
+    },
+    "bx8": {
+     "keys_over": null,
+     "keys_over_pct": null,
+     "stateful": 23186747,
+     "stateless": 7577213,
+     "stateless_pct": 24.630161396647246,
+     "bytes": 59076812521,
+     "mean_bytes": 1920.3253586664396,
+     "vb_per_sig": 480.0813396666099,
+     "x_schnorr": 30.00508372916312
+    },
+    "bx20": {
+     "keys_over": null,
+     "keys_over_pct": null,
+     "stateful": 29851608,
+     "stateless": 912352,
+     "stateless_pct": 2.9656520161903734,
+     "bytes": 30763930736,
+     "mean_bytes": 999.999048757052,
+     "vb_per_sig": 249.999762189263,
+     "x_schnorr": 15.624985136828938
+    }
+   }
+  },
+  "p2wpkh": {
+   "keys": 74489685,
+   "sigs": 274802272,
+   "shapes": {
+    "ux31": {
+     "keys_over": null,
+     "keys_over_pct": null,
+     "stateful": 110464864,
+     "stateless": 164337408,
+     "stateless_pct": 59.80205578504096,
+     "bytes": 1016107845922,
+     "mean_bytes": 3697.5962335638915,
+     "vb_per_sig": 924.3990583909729,
+     "x_schnorr": 57.774941149435804
+    },
+    "ux255": {
+     "keys_over": null,
+     "keys_over_pct": null,
+     "stateful": 140842319,
+     "stateless": 133959953,
+     "stateless_pct": 48.74776035330596,
+     "bytes": 907181556140,
+     "mean_bytes": 3301.2156323802155,
+     "vb_per_sig": 825.3039080950539,
+     "x_schnorr": 51.58149425594087
+    },
+    "bx8": {
+     "keys_over": null,
+     "keys_over_pct": null,
+     "stateful": 140842319,
+     "stateless": 133959953,
+     "stateless_pct": 48.74776035330596,
+     "bytes": 866842579021,
+     "mean_bytes": 3154.422897278666,
+     "vb_per_sig": 788.6057243196665,
+     "x_schnorr": 49.287857769979155
+    },
+    "bx20": {
+     "keys_over": null,
+     "keys_over_pct": null,
+     "stateful": 233332025,
+     "stateless": 41470247,
+     "stateless_pct": 15.090940368935524,
+     "bytes": 438839166269,
+     "mean_bytes": 1596.9269943626957,
+     "vb_per_sig": 399.23174859067393,
+     "x_schnorr": 24.95198428691712
+    }
+   }
+  },
+  "p2tr": {
+   "keys": 11738981,
+   "sigs": 48566166,
+   "shapes": {
+    "ux31": {
+     "keys_over": null,
+     "keys_over_pct": null,
+     "stateful": 17516701,
+     "stateless": 31049465,
+     "stateless_pct": 63.93229599388183,
+     "bytes": 190048183376,
+     "mean_bytes": 3913.180698183999,
+     "vb_per_sig": 978.2951745459998,
+     "x_schnorr": 61.143448409124986
+    },
+    "ux255": {
+     "keys_over": null,
+     "keys_over_pct": null,
+     "stateful": 25161345,
+     "stateless": 23404821,
+     "stateless_pct": 48.19161759649712,
+     "bytes": 164216550792,
+     "mean_bytes": 3381.295340299253,
+     "vb_per_sig": 845.3238350748132,
+     "x_schnorr": 52.83273969217583
+    },
+    "bx8": {
+     "keys_over": null,
+     "keys_over_pct": null,
+     "stateful": 25161345,
+     "stateless": 23404821,
+     "stateless_pct": 48.19161759649712,
+     "bytes": 151816138617,
+     "mean_bytes": 3125.9650724127573,
+     "vb_per_sig": 781.4912681031893,
+     "x_schnorr": 48.84320425644933
+    },
+    "bx20": {
+     "keys_over": null,
+     "keys_over_pct": null,
+     "stateful": 48566166,
+     "stateless": 0,
+     "stateless_pct": 0.0,
+     "bytes": 41475505764,
+     "mean_bytes": 854.0,
+     "vb_per_sig": 213.5,
+     "x_schnorr": 13.34375
+    }
+   }
+  }
+ },
+ "cohort": {
+  "keys": 182371530,
+  "sigs": 535033875,
+  "shapes": {
+   "ux31": {
+    "keys_over": 1060634,
+    "keys_over_pct": 0.5815787146162562,
+    "stateful": 280745211,
+    "stateless": 254288664,
+    "stateless_pct": 47.527582061976915,
+    "bytes": 1638020536118,
+    "mean_bytes": 3061.5267792492577,
+    "vb_per_sig": 765.3816948123144,
+    "x_schnorr": 47.83635592576965
+   },
+   "ux255": {
+    "keys_over": 94091,
+    "keys_over_pct": 0.05159303099557261,
+    "stateful": 344813508,
+    "stateless": 190220367,
+    "stateless_pct": 35.55295765151319,
+    "bytes": 1406383599772,
+    "mean_bytes": 2628.587955803733,
+    "vb_per_sig": 657.1469889509333,
+    "x_schnorr": 41.07168680943333
+   },
+   "bx8": {
+    "keys_over": 94091,
+    "keys_over_pct": 0.05159303099557261,
+    "stateful": 344813508,
+    "stateless": 190220367,
+    "stateless_pct": 35.55295765151319,
+    "bytes": 1326479975439,
+    "mean_bytes": 2479.2448430279296,
+    "vb_per_sig": 619.8112107569824,
+    "x_schnorr": 38.7382006723114
+   },
+   "bx20": {
+    "keys_over": 19,
+    "keys_over_pct": 1.0418292811383443e-05,
+    "stateful": 495888603,
+    "stateless": 39145272,
+    "stateless_pct": 7.316410012356695,
+    "bytes": 649631103306,
+    "mean_bytes": 1214.18686490832,
+    "vb_per_sig": 303.54671622708,
+    "x_schnorr": 18.9716697641925
+   }
+  }
+ },
+ "cohort_bands": [
+  {
+   "band": "1",
+   "keys": 166052524,
+   "keys_pct": 91.05177984743561,
+   "sigs": 166052524,
+   "sigs_pct": 31.03588983034018
+  },
+  {
+   "band": "2",
+   "keys": 6637531,
+   "keys_pct": 3.6395653422439347,
+   "sigs": 13275062,
+   "sigs_pct": 2.4811628983305027
+  },
+  {
+   "band": "3-8",
+   "keys": 6118556,
+   "keys_pct": 3.354995157413002,
+   "sigs": 27083296,
+   "sigs_pct": 5.061977804676387
+  },
+  {
+   "band": "9-32",
+   "keys": 2502285,
+   "keys_pct": 1.3720809382911905,
+   "sigs": 40394041,
+   "sigs_pct": 7.549810000348109
+  },
+  {
+   "band": "33-256",
+   "keys": 966543,
+   "keys_pct": 0.5299856836206835,
+   "sigs": 73921289,
+   "sigs_pct": 13.816188554416298
+  },
+  {
+   "band": "257-1,048,576",
+   "keys": 94072,
+   "keys_pct": 0.051582612702761224,
+   "sigs": 155239447,
+   "sigs_pct": 29.014881908178243
+  },
+  {
+   "band": "over 1,048,576",
+   "keys": 19,
+   "keys_pct": 1.0418292811383443e-05,
+   "sigs": 59068216,
+   "sigs_pct": 11.040089003710278
+  }
+ ],
+ "script_life": {
+  "scripthash": {
+   "keys": 385721607,
+   "sigs": 780581368,
+   "shapes": {
+    "ux31": {
+     "keys_over": 1823562,
+     "keys_over_pct": 0.4727663597025302,
+     "stateful": 573406212,
+     "stateless": 207175156,
+     "stateless_pct": 26.541135170933263,
+     "bytes": 1538282960080,
+     "mean_bytes": 1970.6888008631024,
+     "vb_per_sig": 492.6722002157756,
+     "x_schnorr": 30.792012513485975
+    },
+    "ux255": {
+     "keys_over": 135796,
+     "keys_over_pct": 0.035205702127026554,
+     "stateful": 676581408,
+     "stateless": 103999960,
+     "stateless_pct": 13.323397696061841,
+     "bytes": 1160897650120,
+     "mean_bytes": 1487.2218294095894,
+     "vb_per_sig": 371.80545735239735,
+     "x_schnorr": 23.237841084524835
+    },
+    "bx8": {
+     "keys_over": 135796,
+     "keys_over_pct": 0.035205702127026554,
+     "stateful": 676581408,
+     "stateless": 103999960,
+     "stateless_pct": 13.323397696061841,
+     "bytes": 1047351498200,
+     "mean_bytes": 1341.7582601074844,
+     "vb_per_sig": 335.4395650268711,
+     "x_schnorr": 20.964972814179443
+    },
+    "bx20": {
+     "keys_over": 0,
+     "keys_over_pct": 0.0,
+     "stateful": 780581368,
+     "stateless": 0,
+     "stateless_pct": 0.0,
+     "bytes": 666616488272,
+     "mean_bytes": 854.0,
+     "vb_per_sig": 213.5,
+     "x_schnorr": 13.34375
+    }
+   }
+  },
+  "witness_v0_scripthash": {
+   "keys": 40198235,
+   "sigs": 60116636,
+   "shapes": {
+    "ux31": {
+     "keys_over": 51869,
+     "keys_over_pct": 0.12903302844017903,
+     "stateful": 47134906,
+     "stateless": 12981730,
+     "stateless_pct": 21.594238905849622,
+     "bytes": 101644858940,
+     "mean_bytes": 1690.7941911453595,
+     "vb_per_sig": 422.6985477863399,
+     "x_schnorr": 26.418659236646242
+    },
+    "ux255": {
+     "keys_over": 5231,
+     "keys_over_pct": 0.013013009153262575,
+     "stateful": 50433463,
+     "stateless": 9683173,
+     "stateless_pct": 16.107310129595408,
+     "bytes": 89860150890,
+     "mean_bytes": 1494.763460982747,
+     "vb_per_sig": 373.6908652456867,
+     "x_schnorr": 23.35567907785542
+    },
+    "bx8": {
+     "keys_over": 5231,
+     "keys_over_pct": 0.013013009153262575,
+     "stateful": 50433463,
+     "stateless": 9683173,
+     "stateless_pct": 16.107310129595408,
+     "bytes": 89225776001,
+     "mean_bytes": 1484.211059331397,
+     "vb_per_sig": 371.0527648328493,
+     "x_schnorr": 23.19079780205308
+    },
+    "bx20": {
+     "keys_over": 2,
+     "keys_over_pct": 4.975342822887622e-06,
+     "stateful": 58905558,
+     "stateless": 1211078,
+     "stateless_pct": 2.0145471879031955,
+     "bytes": 57301744138,
+     "mean_bytes": 953.1761580604743,
+     "vb_per_sig": 238.29403951511858,
+     "x_schnorr": 14.893377469694911
+    }
+   }
+  }
+ },
+ "script_win": {
+  "scripthash": {
+   "keys": 8207055,
+   "sigs": 20744039,
+   "shapes": {
+    "ux31": {
+     "keys_over": null,
+     "keys_over_pct": null,
+     "stateful": 12896690,
+     "stateless": 7847349,
+     "stateless_pct": 37.82941692309776,
+     "bytes": 53222029923,
+     "mean_bytes": 2565.6541584307665,
+     "vb_per_sig": 641.4135396076916,
+     "x_schnorr": 40.08834622548073
+    },
+    "ux255": {
+     "keys_over": null,
+     "keys_over_pct": null,
+     "stateful": 16145942,
+     "stateless": 4598097,
+     "stateless_pct": 22.165871361888588,
+     "bytes": 41416414075,
+     "mean_bytes": 1996.5453244182581,
+     "vb_per_sig": 499.13633110456453,
+     "x_schnorr": 31.196020694035283
+    },
+    "bx8": {
+     "keys_over": null,
+     "keys_over_pct": null,
+     "stateful": 16145942,
+     "stateless": 4598097,
+     "stateless_pct": 22.165871361888588,
+     "bytes": 37219528089,
+     "mean_bytes": 1794.2276375878391,
+     "vb_per_sig": 448.5569093969598,
+     "x_schnorr": 28.034806837309986
+    },
+    "bx20": {
+     "keys_over": null,
+     "keys_over_pct": null,
+     "stateful": 20744039,
+     "stateless": 0,
+     "stateless_pct": 0.0,
+     "bytes": 17715409306,
+     "mean_bytes": 854.0,
+     "vb_per_sig": 213.5,
+     "x_schnorr": 13.34375
+    }
+   }
+  },
+  "witness_v0_scripthash": {
+   "keys": 6500018,
+   "sigs": 9748629,
+   "shapes": {
+    "ux31": {
+     "keys_over": null,
+     "keys_over_pct": null,
+     "stateful": 7686335,
+     "stateless": 2062294,
+     "stateless_pct": 21.15470801073669,
+     "bytes": 16296531106,
+     "mean_bytes": 1671.674150898552,
+     "vb_per_sig": 417.918537724638,
+     "x_schnorr": 26.119908607789874
+    },
+    "ux255": {
+     "keys_over": null,
+     "keys_over_pct": null,
+     "stateful": 8428452,
+     "stateless": 1320177,
+     "stateless_pct": 13.54218116208956,
+     "bytes": 13665030160,
+     "mean_bytes": 1401.7386608927266,
+     "vb_per_sig": 350.43466522318164,
+     "x_schnorr": 21.902166576448852
+    },
+    "bx8": {
+     "keys_over": null,
+     "keys_over_pct": null,
+     "stateful": 8428452,
+     "stateless": 1320177,
+     "stateless_pct": 13.54218116208956,
+     "bytes": 13189440849,
+     "mean_bytes": 1352.9534100641229,
+     "vb_per_sig": 338.2383525160307,
+     "x_schnorr": 21.13989703225192
+    },
+    "bx20": {
+     "keys_over": null,
+     "keys_over_pct": null,
+     "stateful": 9622293,
+     "stateless": 126336,
+     "stateless_pct": 1.2959360747034274,
+     "bytes": 8947281294,
+     "mean_bytes": 917.7989329576498,
+     "vb_per_sig": 229.44973323941244,
+     "x_schnorr": 14.340608327463277
+    }
+   }
+  }
+ },
+ "merged_pk_pkh_keys": 5633,
+ "coverage": {
+  "all_inputs": 3617969297,
+  "all_window": 395876947,
+  "single_inputs": 2765460572,
+  "single_window": 354132398,
+  "single_not_one_address": 0,
+  "single_pct": 76.43681703692468,
+  "single_window_pct": 89.45517052297566,
+  "by_type": {
+   "pubkeyhash": {
+    "inputs": 1393741234,
+    "inputs_window": 30762431,
+    "not_one_address": 0
+   },
+   "witness_v0_keyhash": {
+    "inputs": 1041870261,
+    "inputs_window": 274802272,
+    "not_one_address": 0
+   },
+   "scripthash": {
+    "inputs": 780581368,
+    "inputs_window": 20744039,
+    "not_one_address": 0
+   },
+   "witness_v1_taproot": {
+    "inputs": 326312819,
+    "inputs_window": 48566166,
+    "not_one_address": 0
+   },
+   "witness_v0_scripthash": {
+    "inputs": 60116636,
+    "inputs_window": 9748629,
+    "not_one_address": 0
+   },
+   "anchor": {
+    "inputs": 11052603,
+    "inputs_window": 11052432,
+    "not_one_address": 0
+   },
+   "pubkey": {
+    "inputs": 3536258,
+    "inputs_window": 1529,
+    "not_one_address": 0
+   },
+   "multisig": {
+    "inputs": 341774,
+    "inputs_window": 52512,
+    "not_one_address": 340447
+   },
+   "nonstandard": {
+    "inputs": 318000,
+    "inputs_window": 48593,
+    "not_one_address": 318000
+   },
+   "witness_unknown": {
+    "inputs": 98344,
+    "inputs_window": 98344,
+    "not_one_address": 0
+   }
+  }
+ },
+ "shapes": {
+  "ux31": {
+   "label": "UXMSS depth 31",
+   "cap": 32,
+   "first": 548,
+   "last": 1031
+  },
+  "ux255": {
+   "label": "UXMSS depth 255",
+   "cap": 256,
+   "first": 548,
+   "last": 4615
+  },
+  "bx8": {
+   "label": "BXMSS depth 8",
+   "cap": 256,
+   "first": 660,
+   "last": 660
+  },
+  "bx20": {
+   "label": "BXMSS depth 20",
+   "cap": 1048576,
+   "first": 854,
+   "last": 854
+  }
+ }
+}
